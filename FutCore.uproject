@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.4",
+	"Category": "",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "FutCore",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
