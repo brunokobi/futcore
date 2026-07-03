@@ -1,13 +1,19 @@
 # FutCore
 
+![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow?style=for-the-badge)
 ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-5.4-0e1128?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Rendering](https://img.shields.io/badge/Rendering-Forward%20Shading-orange?style=for-the-badge)
 ![Backend](https://img.shields.io/badge/Backend-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![License](https://img.shields.io/badge/License-Unlicensed-lightgrey?style=for-the-badge)
 
-Projeto de jogo de futebol em Unreal Engine 5.4, C++ puro (sem Blueprints no core loop), com física de bola cinemática própria em vez de Chaos.
+> ⚠️ **Projeto em desenvolvimento.** Este é um projeto de estudo, em construção e sujeito a mudanças constantes. Não há versão jogável estável ainda.
+
+## Sobre
+
+**FutCore** é um projeto de jogo de futebol em Unreal Engine 5.4, escrito em C++ puro (sem Blueprints no core loop), com física de bola cinemática própria em vez de Chaos.
+
+O **objetivo principal é de aprendizado**: ter contato prático com a Unreal Engine 5 — arquitetura de Actors/UObjects, o sistema de reflexão da Epic, o ciclo de build C++, tuning de renderização para hardware modesto e integração com backend. O jogo em si é o pretexto para explorar a engine a fundo.
 
 ## Stack
 
@@ -31,6 +37,15 @@ Source/
     FutCore.h / .cpp
     FutBall.h / .cpp   # Bola com integrador cinemático próprio (gravidade, atrito, quique)
 ```
+
+## Status atual
+
+- [x] Scaffold do projeto Unreal 5.4 (C++)
+- [x] Configuração de renderização para APU sem GPU dedicada
+- [x] Física cinemática inicial da bola (`AFutBall`)
+- [ ] Controle de jogador
+- [ ] Regras de partida
+- [ ] Integração com Supabase
 
 ## Regras do projeto
 
